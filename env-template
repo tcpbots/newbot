@@ -1,0 +1,115 @@
+# .env template for GoFile Uploader Telegram Bot
+# Copy this file to .env and fill in your values
+
+# =============================================================================
+# REQUIRED SETTINGS
+# =============================================================================
+
+# Telegram Bot Token (get from @BotFather)
+BOT_TOKEN=your_bot_token_here
+
+# MongoDB Connection String
+MONGO_URI=mongodb://localhost:27017/
+DATABASE_NAME=gofile_bot
+
+# Admin User IDs (comma-separated list)
+ADMIN_IDS=123456789,987654321
+
+# =============================================================================
+# FORCE SUBSCRIPTION SETTINGS
+# =============================================================================
+
+# Enable force subscription to channel
+FORCE_SUB_ENABLED=false
+
+# Channel username (without @) for force subscription
+FORCE_SUB_CHANNEL=your_channel_username
+
+# =============================================================================
+# GOFILE.IO API SETTINGS
+# =============================================================================
+
+# GoFile.io API Token (optional, for authenticated uploads)
+GOFILE_API_TOKEN=your_gofile_api_token
+
+# =============================================================================
+# FILE UPLOAD/DOWNLOAD LIMITS
+# =============================================================================
+
+# Maximum file size for uploads (in bytes) - Default: 2GB
+MAX_FILE_SIZE=2147483648
+
+# Maximum download size (in bytes) - Default: 5GB
+MAX_DOWNLOAD_SIZE=5368709120
+
+# =============================================================================
+# DIRECTORY SETTINGS
+# =============================================================================
+
+# Directory for temporary downloads
+DOWNLOAD_DIR=./downloads
+
+# Directory for temporary files
+TEMP_DIR=./temp
+
+# =============================================================================
+# PERFORMANCE SETTINGS
+# =============================================================================
+
+# Maximum concurrent uploads
+MAX_CONCURRENT_UPLOADS=5
+
+# Maximum concurrent downloads
+MAX_CONCURRENT_DOWNLOADS=3
+
+# Chunk size for file operations (bytes)
+CHUNK_SIZE=8192
+
+# Progress update interval (seconds)
+PROGRESS_UPDATE_INTERVAL=2
+
+# =============================================================================
+# RATE LIMITING
+# =============================================================================
+
+# User rate limit (requests per minute)
+USER_RATE_LIMIT=5
+
+# Upload cooldown (seconds between uploads)
+UPLOAD_COOLDOWN=10
+
+# =============================================================================
+# LOGGING
+# =============================================================================
+
+# Log level (DEBUG, INFO, WARNING, ERROR)
+LOG_LEVEL=INFO
+
+# Log file path
+LOG_FILE=bot.log
+
+# =============================================================================
+# WEBHOOK SETTINGS (OPTIONAL)
+# =============================================================================
+
+# Webhook URL (for production deployment)
+# WEBHOOK_URL=https://your-domain.com/webhook
+
+# Webhook port
+# WEBHOOK_PORT=8443
+
+# SSL Certificate path (for webhook)
+# WEBHOOK_SSL_CERT=/path/to/cert.pem
+
+# SSL Private key path (for webhook)
+# WEBHOOK_SSL_PRIV=/path/to/key.pem
+
+# =============================================================================
+# QUALITY SETTINGS
+# =============================================================================
+
+# Default video quality for downloads
+DEFAULT_VIDEO_QUALITY=best
+
+# Default audio quality for downloads
+DEFAULT_AUDIO_QUALITY=best
